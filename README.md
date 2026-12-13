@@ -1,6 +1,7 @@
 # Эксперимент: понимание видео через OpenRouter
 
 Публичный исходный код: [SemDan/okko-video-understanding](https://github.com/SemDan/okko-video-understanding).
+Сайт с результатами: [открыть интерактивный отчёт](https://okko-video-vlm-lab-semdan.stirringtarragon16.chatgpt.site).
 Видео, ключи и реальные ответы не входят в репозиторий.
 Подготовка веб-версии описана в [docs/publishing.md](docs/publishing.md).
 
